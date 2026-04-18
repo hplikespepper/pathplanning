@@ -1,2 +1,6 @@
 *__pycache__*
 *.ckpt
+carla/
+codex/
+LICENSE
+README.md
